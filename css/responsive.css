@@ -1,0 +1,228 @@
+/* Additional responsive styles for better mobile experience */
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: white;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        padding: 20px;
+    }
+
+    .nav.active {
+        display: block;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav ul li {
+        margin: 0;
+    }
+
+    .nav ul li a {
+        display: block;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Hamburger menu button */
+    .hamburger {
+        display: block;
+        cursor: pointer;
+        font-size: 24px;
+        color: #333;
+    }
+
+    .header-content {
+        position: relative;
+    }
+
+    .header-content .hamburger {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large Desktop */
+@media (min-width: 1201px) {
+    .hero-content h2 {
+        font-size: 56px;
+    }
+
+    .hero-content p {
+        font-size: 28px;
+    }
+}
+
+/* Touch-friendly buttons on mobile */
+@media (max-width: 768px) {
+    .btn {
+        padding: 12px 24px;
+        font-size: 18px;
+        min-height: 44px;
+    }
+
+    .quantity-selector button,
+    .cart-item-quantity button {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .search-bar input {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}
+
+/* Improved form styles for mobile */
+@media (max-width: 768px) {
+    .checkout-form,
+    .auth-form {
+        padding: 20px;
+        margin: 0 10px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group input,
+    .form-group select {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}
+
+/* Product card improvements for mobile */
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product-card {
+        margin: 0 10px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        margin: 0 10px;
+    }
+}
+
+/* Cart improvements for mobile */
+@media (max-width: 768px) {
+    .cart-item {
+        grid-template-columns: 80px 1fr;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .cart-item img {
+        grid-row: span 2;
+    }
+
+    .cart-item-actions {
+        grid-column: 2;
+        justify-self: end;
+    }
+}
+
+/* Footer improvements for mobile */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-section h4 {
+        margin-bottom: 10px;
+    }
+}
+
+/* Hero section mobile optimization */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+
+/* Search bar mobile optimization */
+@media (max-width: 768px) {
+    .search-bar {
+        order: -1;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .search-bar input {
+        flex: 1;
+        width: auto;
+    }
+}
+
+/* Product detail mobile optimization */
+@media (max-width: 768px) {
+    .product-detail-content {
+        gap: 20px;
+    }
+
+    .product-info h2 {
+        font-size: 24px;
+    }
+
+    .product-info .price {
+        font-size: 24px;
+    }
+}
+
+/* Order confirmation mobile optimization */
+@media (max-width: 768px) {
+    .order-confirmation {
+        padding: 60px 0;
+    }
+
+    .confirmation-content h2 {
+        font-size: 28px;
+    }
+
+    .confirmation-icon {
+        font-size: 60px;
+    }
+}
